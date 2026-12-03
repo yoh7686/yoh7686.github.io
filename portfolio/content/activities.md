@@ -1,5 +1,13 @@
 # activities
 
+## 追手門学院大学 授業
+
+- id: event-sheet-0551
+- date: 2026-12-02
+- kind: 講義
+- subtitle: デジタルゲームのナラティブ
+- omit_news: true
+
 ## IPA 未踏IT人材発掘・育成事業 八合目会議（11月21日・22日）
 
 - id: event-2026-11-21-ipa-mitou-hachigome
