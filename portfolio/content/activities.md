@@ -812,7 +812,6 @@
 - id: event-legacy-viii-001
 - date: 2018-04
 - kind: 講演・研究会等
-- subtitle: 原簿記載を参照
 
 ## IES研究会
 
@@ -847,8 +846,6 @@
 - id: event-legacy-viii-005
 - date: 2018-03
 - kind: 講演・研究会等
-- subtitle: 原簿記載を参照
-- note: 他の記録と同一活動の可能性があります。
 
 ## パナソニック社内セミナー(Unity道場)
 
@@ -923,16 +920,12 @@
 - id: event-legacy-viii-014
 - date: 2017-09
 - kind: 講演・研究会等
-- subtitle: 原簿記載を参照
-- note: 他の記録と同一活動の可能性があります。
 
 ## クリエイターではなく 自分が作るこれからのVR/AR，徳島県VR/AR未来創造シンポジウム (09/2017)
 
 - id: event-legacy-viii-013
 - date: 2017-09
 - kind: 講演・研究会等
-- subtitle: 原簿記載を参照
-- note: 他の記録と同一活動の可能性があります。
 
 ## D-Studio 講演 第2回
 
@@ -952,8 +945,6 @@
 - id: event-legacy-viii-015
 - date: 2017-08
 - kind: 講演・研究会等
-- subtitle: 原簿記載を参照
-- note: 他の記録と同一活動の可能性があります。
 
 ## DeNA GDM キャリア勉強会
 
@@ -1000,7 +991,6 @@
 - id: event-legacy-viii-019
 - date: 2017-04
 - kind: 講演・研究会等
-- subtitle: 原簿記載を参照
 
 ## IPSJ-ONE 2017
 
@@ -1040,8 +1030,6 @@
 - id: event-legacy-viii-023
 - date: 2016-11
 - kind: 講演・研究会等
-- subtitle: 原簿記載を参照
-- note: 他の記録と同一活動の可能性があります。
 
 ## AUGM東京
 
@@ -1068,8 +1056,6 @@
 - id: event-legacy-viii-024
 - date: 2016-09
 - kind: 講演・研究会等
-- subtitle: 原簿記載を参照
-- note: 他の記録と同一活動の可能性があります。
 
 ## CEDEC 2016 ペラコン2016
 
@@ -1124,7 +1110,6 @@
 - id: event-legacy-viii-025
 - date: 2016-07
 - kind: 講演・研究会等
-- subtitle: 原簿記載を参照
 
 ## Unlimited Corridor 体験会
 
@@ -1210,8 +1195,6 @@
 - id: event-legacy-viii-032
 - date: 2016-01
 - kind: 講演・研究会等
-- subtitle: 原簿記載を参照
-- note: 他の記録と同一活動の可能性があります。
 
 ## ニコニコ学会βファイナル
 
@@ -1231,8 +1214,6 @@
 - id: event-legacy-viii-033
 - date: 2015-12
 - kind: 講演・研究会等
-- subtitle: 原簿記載を参照
-- note: 他の記録と同一活動の可能性があります。
 
 ## PLANETS 次世代エンタメ研究会
 
@@ -1252,7 +1233,6 @@
 - id: event-legacy-viii-034
 - date: 2015-10
 - kind: 講演・研究会等
-- subtitle: 原簿記載を参照
 
 ## エンタテインメントコンピューティング2015
 
@@ -1305,8 +1285,6 @@
 - id: event-legacy-viii-035
 - date: 2015-08
 - kind: 講演・研究会等
-- subtitle: 原簿記載を参照
-- note: 他の記録と同一活動の可能性があります。
 
 ## 徳島県中高生プログラミングセミナー
 
@@ -1334,8 +1312,6 @@
 - id: event-legacy-viii-036
 - date: 2015-07
 - kind: 講演・研究会等
-- subtitle: 原簿記載を参照
-- note: 他の記録と同一活動の可能性があります。
 
 ## NRI Unity勉強会
 
@@ -1377,7 +1353,6 @@
 - id: event-legacy-viii-037
 - date: 2015-03
 - kind: 講演・研究会等
-- subtitle: 原簿記載を参照
 
 ## AUGM大分 2015
 
@@ -1437,7 +1412,6 @@
 - id: event-legacy-viii-040
 - date: 2014-10
 - kind: 講演・研究会等
-- subtitle: 原簿記載を参照
 
 ## CEDEC 2014
 
@@ -1497,22 +1471,18 @@
 - id: event-legacy-viii-042
 - date: 2014-04
 - kind: 講演・研究会等
-- subtitle: 原簿記載を参照
 
 ## 誰でも神プレイできるシューティングゲーム，第7回ニコニコ学会βシンポジウム (04/2014)
 
 - id: event-legacy-viii-041
 - date: 2014-04
 - kind: 講演・研究会等
-- subtitle: 原簿記載を参照
-- note: 他の記録と同一活動の可能性があります。
 
 ## Funを製品に エンターテインメント研究の現状，Developers Summit 2014 (02/2014)
 
 - id: event-legacy-viii-043
 - date: 2014-02
 - kind: 講演・研究会等
-- subtitle: 原簿記載を参照
 
 ## クロスモーダルデザインワークショップ 講演
 
@@ -1563,7 +1533,6 @@
 - id: event-legacy-viii-048
 - date: 2011-12
 - kind: 講演・研究会等
-- subtitle: 原簿記載を参照
 
 ## CEDEC 2011 ローカライズ・パネル
 
@@ -2352,7 +2321,7 @@
 - id: event-sheet-0330
 - date: 2021-12-01
 - kind: 講演
-- subtitle: ゲームだけじゃない！Unityの広がる可能性(推定)
+- subtitle: ゲームだけじゃない！Unityの広がる可能性
 
 ## INIAD(東洋大学) ゲスト講義
 
@@ -2398,7 +2367,7 @@
 
 - id: event-sheet-0319
 - date: 2021-08-27
-- kind: 講義(推定)
+- kind: 講義
 - omit_news: true
 
 ## 名古屋情報メディア専門学校 オープンキャンパス講演
@@ -2805,11 +2774,12 @@
 - kind: 講義
 - omit_news: true
 
-## 文教大学 高田先生の授業(金曜クラス)
+## 文教大学授業
 
 - id: event-sheet-0203
 - date: 2018-06-29
 - kind: 講義
+- subtitle: Unityの説明と事例
 - omit_news: true
 
 ## 専門学校WiZ 授業
@@ -2826,7 +2796,7 @@
 - kind: 講義
 - subtitle: コンピュータ技術の応用事例
 
-## 文教大学 高田先生の授業(月曜クラス)
+## 文教大学授業
 
 - id: event-sheet-0200
 - date: 2018-06-18
@@ -2899,8 +2869,6 @@
 - id: event-legacy-ix-002
 - date: 2018-02
 - kind: 教育
-- subtitle: 原簿記載を参照
-- note: 他の記録と同一活動の可能性があります。
 
 ## 明治大学 シンポジウム
 
@@ -2955,8 +2923,6 @@
 - id: event-legacy-ix-006
 - date: 2017-10
 - kind: 教育
-- subtitle: 原簿記載を参照
-- note: 他の記録と同一活動の可能性があります。
 
 ## 穴吹デザイン専門学校 初心者向けUnity講座
 
@@ -2970,8 +2936,6 @@
 - id: event-legacy-ix-007
 - date: 2017-09
 - kind: 教育
-- subtitle: 原簿記載を参照
-- note: 他の記録と同一活動の可能性があります。
 
 ## 東京大学 身体情報学セミナー
 
@@ -3126,8 +3090,6 @@
 - id: event-legacy-ix-015
 - date: 2016-11
 - kind: 教育
-- subtitle: 原簿記載を参照
-- note: 他の記録と同一活動の可能性があります。
 
 ## 芝浦工業大学 VR演習 Unityセミナー
 
@@ -3141,8 +3103,6 @@
 - id: event-legacy-ix-018
 - date: 2016-10
 - kind: 教育
-- subtitle: 原簿記載を参照
-- note: 他の記録と同一活動の可能性があります。
 
 ## IVRC YOUTH出場者向けUnity講習
 
@@ -3234,8 +3194,6 @@
 - id: event-legacy-ix-021
 - date: 2016-04
 - kind: 教育
-- subtitle: 原簿記載を参照
-- note: 他の記録と同一活動の可能性があります。
 
 ## Tech.C 講義
 
@@ -3263,7 +3221,6 @@
 - id: event-legacy-ix-023
 - date: 2016-01
 - kind: 教育
-- subtitle: 原簿記載を参照
 
 ## 東京工業大学 小池研 Unity講習会
 
@@ -3367,16 +3324,12 @@
 - id: event-legacy-ix-030
 - date: 2015-07
 - kind: 教育
-- subtitle: 原簿記載を参照
-- note: 他の記録と同一活動の可能性があります。
 
 ## 座・芸夢 若手プランナー育成塾，DeNA (06/2015, 10/2015)
 
 - id: event-legacy-ix-033
 - date: 2015-06/2015-10
 - kind: 教育
-- subtitle: 原簿記載を参照
-- note: 他の記録と同一活動の可能性があります。
 
 ## 慶應義塾大学 授業
 
@@ -3389,7 +3342,6 @@
 - id: event-legacy-ix-032
 - date: 2015-06
 - kind: 教育
-- subtitle: 原簿記載を参照
 
 ## 科学技術高等学校 コンピュータ部 Unityレクチャー
 
@@ -3469,8 +3421,6 @@
 - id: event-legacy-ix-039
 - date: 2014-08
 - kind: 教育
-- subtitle: 原簿記載を参照
-- note: 他の記録と同一活動の可能性があります。
 
 ## 京都工芸繊維大学 倉本研 講義
 
@@ -3514,22 +3464,18 @@
 - id: event-legacy-ix-044
 - date: 2014-07
 - kind: 教育
-- subtitle: 原簿記載を参照
-- note: 他の記録と同一活動の可能性があります。
 
 ## 講演，神戸大学 塚本・寺田研究室 (07/2014)
 
 - id: event-legacy-ix-043
 - date: 2014-07
 - kind: 教育
-- subtitle: 原簿記載を参照
 
 ## 講演，大阪大学 前田研究室 (07/2014)
 
 - id: event-legacy-ix-042
 - date: 2014-07
 - kind: 教育
-- subtitle: 原簿記載を参照
 
 ## 神奈川工科大学 講義
 
@@ -3573,8 +3519,6 @@
 - id: event-legacy-ix-047
 - date: 2014-02
 - kind: 教育
-- subtitle: 原簿記載を参照
-- note: 他の記録と同一活動の可能性があります。
 
 ## 慶應義塾大学KMD 講義
 
@@ -3633,7 +3577,6 @@
 - id: event-legacy-ix-050
 - date: 2013-07
 - kind: 教育
-- subtitle: 原簿記載を参照
 
 ## 東京工科大学 メディア学連続講義
 
@@ -3647,8 +3590,6 @@
 - id: event-legacy-ix-051
 - date: 2013
 - kind: 教育
-- subtitle: 原簿記載を参照
-- note: 他の記録と同一活動の可能性があります。
 
 ## 明治大学 講義
 
@@ -3679,14 +3620,12 @@
 - id: event-legacy-ix-054
 - date: 2012-07
 - kind: 教育
-- subtitle: 原簿記載を参照
 
 ## 講義「VR特論」，電気通信大学大学院 (10/2009)
 
 - id: event-legacy-ix-055
 - date: 2009-10
 - kind: 教育
-- subtitle: 原簿記載を参照
 
 ## 東京ゲームショウ2026 Selected Indies 80
 
@@ -3919,7 +3858,7 @@
 
 - id: event-sheet-0415
 - date: 2023-09-15
-- kind: 審査(推定)
+- kind: 審査
 
 ## エンタテインメントコンピューティング2023(EC2023)
 
@@ -4069,7 +4008,7 @@
 
 - id: event-sheet-0091
 - date: 2016-02-14
-- kind: 審査(推定)
+- kind: 審査
 - omit_news: true
 
 ## 日本工学院 作品講評
@@ -4083,7 +4022,7 @@
 
 - id: event-sheet-0048
 - date: 2015-02-14
-- kind: 審査(推定)
+- kind: 審査
 - omit_news: true
 
 ## はこだて未来大 角先生授業 ゲーム発表会 講評
