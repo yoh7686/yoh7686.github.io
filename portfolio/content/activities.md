@@ -125,14 +125,14 @@
 - id: event-sheet-0473
 - date: 2025-07-30
 - kind: 講演
-- subtitle: シリアスゲームではゲームという言葉を強く使わない方がいい
+- subtitle: デジタルとアナログの接点
 
 ## CEDEC 2025
 
 - id: event-sheet-0472
 - date: 2025-07-22
 - kind: 講演(共同)
-- subtitle: 豆知識ではない心理学(資料名からの推定)
+- subtitle: 豆知識ではない心理学
 - omit_news: true
 
 ## JASPIC 全体合宿 基調講演
@@ -3863,7 +3863,6 @@
 - id: event-media-202504-igi5
 - date: 2025-04
 - kind: メンター・特別賞選定
-- subtitle: TIMEMOON
 
 ## 未踏IT 2024 中間発表
 
@@ -3946,7 +3945,6 @@
 - id: event-media-202304-igi3
 - date: 2023-04
 - kind: メンター・特別賞選定
-- subtitle: 雨雫のアンブレラ
 
 ## 神奈川工科大学 MediaExpo
 
