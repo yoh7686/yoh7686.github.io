@@ -1699,13 +1699,6 @@
 - kind: 講義+WS
 - subtitle: ゲームの物語と創発的ナラティブ
 
-## スクウェア・エニックス 社内ワークショップ
-
-- id: event-sheet-0520
-- date: 2026-05-12
-- kind: ワークショップ講師
-- omit_news: true
-
 ## 最強ゲームジャム2026
 
 - id: event-sheet-0519
