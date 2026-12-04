@@ -1,5 +1,13 @@
 # activities
 
+## iGi第7期説明会
+
+- id: event-2026-12-03-igi-setsumeikai
+- date: 2026-12-03
+- kind: 登壇
+- subtitle: クリエイターとメンターによるトークセッション
+- omit_news: true
+
 ## 追手門学院大学 授業
 
 - id: event-sheet-0551
