@@ -479,6 +479,14 @@
 - url: https://cedil.cesa.or.jp/cedil_sessions/view/658
 - source_label: 資料・掲載先
 
+## 高橋うるる，簗瀬洋平，広田光一，野嶋琢也「アクションゲームにおける物理的な当たり判定と主観的認識のずれの検証」第34回インタラクティブシステムとソフトウェアに関するワークショップ（WISS 2026），デモ予稿 2-B07（2026）
+
+- id: achievement-vii-004
+- category: デモ・ポスター発表
+- date: 2026-12-02
+- url: https://www.wiss.org/WISS2026Proceedings/data/demo/2-B07.pdf
+
+
 ## 簗瀬洋平，鳴海拓志：誰でも神プレイできるジャンプアクションゲーム，WISS 2015 (2015)
 
 - id: achievement-vii-001
