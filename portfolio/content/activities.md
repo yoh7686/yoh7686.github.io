@@ -1,5 +1,11 @@
 # activities
 
+## 創風 メンター就任
+
+- id: event-2026-12-07-sofu-mentor
+- date: 2026-12-07
+- kind: メンター
+
 ## iGi第7期説明会
 
 - id: event-2026-12-03-igi-setsumeikai
