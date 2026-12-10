@@ -97,18 +97,18 @@ try {
     const updated = recordActivity(original, data, today);
     if (updated !== original) writeFileSync(privateFile, updated, "utf8");
   } else if (command === "project" && args.length >= 3 &&
-      args.slice(3).every(arg => ["--news", "--include-subject"].includes(arg))) {
+      args.slice(3).every(arg => ["--news", "--no-news", "--include-subject"].includes(arg))) {
     const [privateFile, publicFile, id, ...flags] = args;
     const original = readFileSync(publicFile, "utf8");
     const updated = projectActivity(readFileSync(privateFile, "utf8"), original, id, today, {
-      news: flags.includes("--news"),
+      news: !flags.includes("--no-news"),
       includeSubject: flags.includes("--include-subject")
     });
     if (updated !== original) writeFileSync(publicFile, updated, "utf8");
   } else {
     throw new Error(
       "Usage:\n  node portfolio/update-activity.mjs record PRIVATE.md INPUT.json\n" +
-      "  node portfolio/update-activity.mjs project PRIVATE.md portfolio/content/activities.md EVENT_ID [--news] [--include-subject]"
+      "  node portfolio/update-activity.mjs project PRIVATE.md portfolio/content/activities.md EVENT_ID [--news | --no-news] [--include-subject]"
     );
   }
 } catch (error) {
