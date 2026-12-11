@@ -1,5 +1,11 @@
 # activities
 
+## Plateau Award審査
+
+- id: event-sheet-0552
+- date: 2026-12-05
+- kind: 審査
+
 ## 創風 メンター就任
 
 - id: event-2026-12-07-sofu-mentor
