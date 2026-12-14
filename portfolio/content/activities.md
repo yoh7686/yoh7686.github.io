@@ -1,5 +1,12 @@
 # activities
 
+## 北海道情報大学「情報メディア入門Ⅱ」
+
+- id: event-sheet-0550
+- date: 2026-11-24
+- kind: 講義
+- subtitle: 広がるゲームエンジンの世界
+
 ## Plateau Award審査
 
 - id: event-sheet-0552
