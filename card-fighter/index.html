@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<title>カードで殴れ</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #15102a; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; font-family: sans-serif; color: #fff; }
+  canvas { width: min(100vw, 177.78vh); height: min(56.25vw, 100vh); display: block; touch-action: none; outline: none; }
+  #load { position: fixed; left: 50%; top: 50%; width: 280px; margin-left: -140px; text-align: center; }
+  #track { height: 10px; margin-top: 12px; border-radius: 5px; background: #2a2348; overflow: hidden; }
+  #bar { height: 100%; width: 0; background: #ffd23f; }
+</style>
+</head>
+<body>
+<canvas id="unity-canvas" tabindex="-1"></canvas>
+<div id="load"><span id="msg">読み込み中…</span><div id="track"><div id="bar"></div></div></div>
+<script src="Build/card-fighter.loader.js"></script>
+<script>
+  const canvas = document.getElementById("unity-canvas"), load = document.getElementById("load");
+  createUnityInstance(canvas, {
+    dataUrl: "Build/card-fighter.data.unityweb",
+    frameworkUrl: "Build/card-fighter.framework.js.unityweb",
+    codeUrl: "Build/card-fighter.wasm.unityweb",
+    streamingAssetsUrl: "StreamingAssets",
+    companyName: "CardFighter",
+    productName: "カードで殴れ",
+    productVersion: "0.1.0",
+  }, p => { document.getElementById("bar").style.width = p * 100 + "%"; })
+    .then(() => { load.remove(); canvas.focus(); })
+    .catch(e => { document.getElementById("msg").textContent = "起動できませんでした: " + e; });
+</script>
+</body>
+</html>
