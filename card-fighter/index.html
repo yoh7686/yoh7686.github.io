@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
-<title>カードで殴れ</title>
+<title>Kakutoon Fight</title>
 <style>
   html, body { margin: 0; height: 100%; background: #15102a; overflow: hidden; }
   body { display: flex; align-items: center; justify-content: center; font-family: sans-serif; color: #fff; }
@@ -16,6 +16,10 @@
 <body>
 <canvas id="unity-canvas" tabindex="-1"></canvas>
 <div id="load"><span id="msg">読み込み中…</span><div id="track"><div id="bar"></div></div></div>
+<script>
+  // Unity 6000.7はJSPI対応ブラウザでタッチするとSuspendErrorで止まる。JSPIはWebGPU用でWebGL 2では不要なので、読み込み前に無効にする
+  WebAssembly.promising = WebAssembly.Suspending = undefined;
+</script>
 <script src="Build/card-fighter.loader.js"></script>
 <script>
   const canvas = document.getElementById("unity-canvas"), load = document.getElementById("load");
@@ -25,7 +29,7 @@
     codeUrl: "Build/card-fighter.wasm.unityweb",
     streamingAssetsUrl: "StreamingAssets",
     companyName: "CardFighter",
-    productName: "カードで殴れ",
+    productName: "Kakutoon Fight",
     productVersion: "0.1.0",
   }, p => { document.getElementById("bar").style.width = p * 100 + "%"; })
     .then(() => { load.remove(); canvas.focus(); })
