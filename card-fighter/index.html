@@ -2,63 +2,11 @@
 <html>
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FrameBout</title>
-<meta name="description" content="フレーム単位の攻防が味わえるターン制格闘ゲーム / A turn-based fighting game where every frame counts">
-<meta property="og:title" content="FrameBout">
-<meta property="og:description" content="フレーム単位の攻防が味わえるターン制格闘ゲーム / A turn-based fighting game where every frame counts">
-<style>
-  html, body { margin: 0; height: 100%; background: #15102a; overflow: hidden; }
-  body { display: flex; align-items: center; justify-content: center; font-family: sans-serif; color: #fff; }
-  canvas { width: min(100vw, 177.78vh); height: min(56.25vw, 100vh); display: block; touch-action: none; outline: none; }
-  #load { position: fixed; left: 50%; top: 50%; width: 280px; margin-left: -140px; text-align: center; }
-  #track { height: 10px; margin-top: 12px; border-radius: 5px; background: #2a2348; overflow: hidden; }
-  #bar { height: 100%; width: 0; background: #ffd23f; }
-</style>
+<link rel="canonical" href="https://yoh7686.github.io/framebout/">
+<script>location.replace("/framebout/" + location.search + location.hash);</script>
+<noscript><meta http-equiv="refresh" content="0; url=/framebout/"></noscript>
 </head>
-<body>
-<canvas id="unity-canvas" tabindex="-1"></canvas>
-<div id="load"><span id="msg"></span><div id="track"><div id="bar"></div></div></div>
-<script>
-  // Unity 6000.7はJSPI対応ブラウザでタッチするとSuspendErrorで止まる。JSPIはWebGPU用でWebGL 2では不要なので、読み込み前に無効にする
-  WebAssembly.promising = WebAssembly.Suspending = undefined;
-</script>
-<script src="Build/card-fighter.loader.js"></script>
-<script>
-  // ゲームが動くまでの短い文。ゲームの中で言語を選んでいても、ここではブラウザの言語を使う
-  const WORDS = {
-    ja: ["読み込み中…", "起動できませんでした"], en: ["Loading…", "Could not start"], zhs: ["加载中…", "无法启动"], zht: ["載入中…", "無法啟動"], ko: ["불러오는 중…", "시작할 수 없습니다"],
-    es: ["Cargando…", "No se pudo iniciar"], pt: ["Carregando…", "Não foi possível iniciar"], fr: ["Chargement…", "Impossible de démarrer"], de: ["Wird geladen…", "Start fehlgeschlagen"],
-    it: ["Caricamento…", "Impossibile avviare"], ru: ["Загрузка…", "Не удалось запустить"], id: ["Memuat…", "Gagal memulai"], vi: ["Đang tải…", "Không thể khởi động"],
-  };
-  const tongue = (navigator.languages || [navigator.language || "en"]).map(t => { t = t.toLowerCase(); return t.startsWith("zh") ? (/hant/.test(t) || !/hans/.test(t) && /-(tw|hk|mo)/.test(t) ? "zht" : "zhs") : t.split("-")[0]; }).find(t => WORDS[t]) || "en";
-  document.documentElement.lang = { zhs: "zh-Hans", zht: "zh-Hant" }[tongue] || tongue;
-  document.getElementById("msg").textContent = WORDS[tongue][0];
-  const canvas = document.getElementById("unity-canvas"), load = document.getElementById("load");
-  // セーブは1つのファイルなので、古いタブが保存すると新しいタブの記録が消える。最後に開いたタブだけで遊べるようにする
-  const SPOT = "card-fighter.tab:" + location.pathname.replace(/[^/]*$/, ""), me = Date.now() + "-" + Math.random(), OFF = "#stopped";
-  const owner = () => { try { return localStorage.getItem(SPOT); } catch { return null; } };
-  const check = () => { const o = owner(); if (o && o !== me) { removeEventListener("storage", check); location.replace(location.pathname + location.search + OFF); location.reload(); } };
-  if (location.hash === OFF) {
-    const ja = tongue === "ja", b = document.createElement("button"); b.textContent = ja ? "このタブで遊ぶ" : "Play here"; b.style.cssText = "display:block;margin:20px auto 0;padding:12px 28px;border:0;border-radius:24px;background:#ffd23f;color:#141824;font:inherit;cursor:pointer";
-    b.onclick = () => { history.replaceState(null, "", location.pathname + location.search); location.reload(); };
-    document.getElementById("msg").textContent = ja ? "ほかのタブで開いたので、このタブは止めました。" : "The game was opened in another tab, so this one has stopped."; document.getElementById("msg").append(b); document.getElementById("bar").parentElement.style.display = "none";
-  } else {
-  addEventListener("hashchange", () => { if (location.hash.startsWith("#vs=")) location.reload(); }); // 遊んでいるタブに、挑戦状のリンクを入れたとき
-  try { localStorage.setItem(SPOT, me); } catch { }
-  addEventListener("storage", check); addEventListener("pageshow", check); addEventListener("focus", check); document.addEventListener("visibilitychange", check);
-  createUnityInstance(canvas, {
-    dataUrl: "Build/card-fighter.data.unityweb",
-    frameworkUrl: "Build/card-fighter.framework.js.unityweb",
-    codeUrl: "Build/card-fighter.wasm.unityweb",
-    streamingAssetsUrl: "StreamingAssets",
-    companyName: "CardFighter",
-    productName: "FrameBout",
-    productVersion: "0.1.0",
-  }, p => { document.getElementById("bar").style.width = p * 100 + "%"; })
-    .then(() => { load.remove(); canvas.focus(); })
-    .catch(e => { document.getElementById("msg").textContent = WORDS[tongue][1] + ": " + e; });
-  }
-</script>
-</body>
+<body><a href="/framebout/">FrameBout</a></body>
 </html>
